@@ -2,6 +2,10 @@
 
 The `LlmMemory::Broca` class provides methods to generate responses to prompts using OpenAI's models.
 
+## Usage
+
+The following is an example of how to use the `LlmMemory::Broca` class.
+
 ```ruby
 # Initialize the Broca
 broca = LlmMemory::Broca.new(
@@ -64,10 +68,6 @@ Returns the tokenizer used to encode the messages. The tokenizer is created from
 ## Attributes
 
 - `messages` (Array[Hash]): The array of messages. Each message is a hash with a `:role` (String) and `:content` (String).
-
-## Usage
-
-The following is an example of how to use the `LlmMemory::Broca` class.
 
 
 ## Exceptions
