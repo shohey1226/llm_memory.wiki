@@ -9,7 +9,13 @@ The following is an example of how to use the `LlmMemory::Hippocampus` class.
 
 ```ruby
 # Initialize the Hippocampus
-hippocampus = LlmMemory::Hippocampus.new(embedding_name: :openai, chunk_size: 1024, chunk_overlap: 50, store_name: :redis, index_name: "my_index")
+hippocampus = LlmMemory::Hippocampus.new(
+  embedding_name: :openai, 
+  chunk_size: 1024, 
+  chunk_overlap: 50, 
+  store_name: :redis, 
+  index_name: "my_index"
+)
 
 # Define some documents
 documents = [
