@@ -99,16 +99,6 @@ Returns an array of hashes where each hash represents a document with `:content`
 
 Drops the index, effectively deleting all stored data.
 
-### `add_vectors(docs) -> Array[Hash]`
-
-Adds vectors to the documents.
-
-Parameters:
-
-- `docs` (Array[Hash]): An array of hashes where each hash represents a document with `:content` (String) and `:metadata` (Hash).
-
-Returns an array of hashes where each hash represents a document with `:content` (String), `:metadata` (Hash), and a `:vector`.
-
 ### `make_chunks(docs) -> Array[Hash]`
 
 Divides documents into chunks if their content length exceeds the `chunk_size`.
