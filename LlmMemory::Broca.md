@@ -47,6 +47,38 @@ Parameters:
 
 Returns the generated response as a string.
 
+### `respond_with_schema(context: context, schema: schema) -> Hash`
+
+Using OpenAI function calling to format the output. 
+
+Parameters:
+
+- `context` (Hash): The arguments to be used in the prompt for ERB.
+- `schema` (Hash): The parameters to be used for functional calling.
+
+Returns the generated response as a hash.
+
+#### Example
+
+```ruby
+related_docs = [{content: "My name is Shohei"}, {content: "I'm a software engineer"}]
+broca = LlmMemory::Broca.new(prompt: template)
+res = broca.respond_with_schema(
+  context: {related_docs: related_docs, query_str: "what is my name?"},
+  schema: { # JSON Schema
+    type: :object,
+    properties: {
+      name: {
+        type: :string,
+        description: "The name of person"
+      }
+    },
+    required: ["name"]
+  }
+)
+```
+
+
 ### `generate_prompt(args) -> String`
 
 Generates the final prompt by substituting the arguments into the prompt.
